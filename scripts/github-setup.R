@@ -31,3 +31,24 @@ usethis::use_git_config(user.name  ="arlindomalheia", user.email="arlindomalheia
 
 # please open git bash and run this code
 # rm "G:/My Drive/Courses/Hackathon Course/Ammnet-hackaton-github/.git/index.lock"
+
+
+# To run commit on terminal, run the following codes
+# git add .\scripts\github-setup.R
+# git add .\.gitignore
+# git commit -m "Created a new script for connected git creds to RStudio."
+
+# try making a local commit
+# by using the graphic interface
+# or the Terminal
+
+# create a "local" folder and add to gitignore
+dir.create("local")
+
+usethis::use_git_ignore("local")
+
+# create Github repository (cloud)
+# usethis::use_github(private = TRUE) # if you want to create a private repository
+usethis::use_github() # public repository
+
+# a README is just kind of tell people what is the purpose of the project
